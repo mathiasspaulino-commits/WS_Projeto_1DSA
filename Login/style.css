@@ -1,0 +1,80 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+.background{
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle at 20% 20%, #173b80, transparent 30%), radial-gradient(circle at 80% 80%, #4b137a, transparent 30%), #050816;
+    overflow: hidden;
+}
+
+/* Elementos Decorativos */
+
+.circle{
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(2px);
+    opacity: 0.5;
+    animation: floating 8s ease-in-out-infinite;
+}
+
+.circle-1{
+    width: 300px;
+    height: 250px;
+    background: #2563eb;
+    top: -100px;
+    left: -100px;
+}
+
+.circle-2{
+    width: 250px;
+    height: 25px;
+    background: #4b13;
+    right: -80px;
+    bottom: -80px;
+    animation-delay: 0.2s;
+}
+
+.circle-3{
+    width: 150px;
+    height: 120px;
+    right: 15%;
+    top: 15%;
+    opacity: 0.2;
+    animation-delay: 4s;
+}
+
+/* Container */
+
+.login-container{
+    position: relative;
+    z-index: 10;
+    width: 100%;
+    max-width: 430px;
+    padding: 20px;
+}
+
+/* Card */
+
+.login-card{
+    padding: 40px;
+    background: rgba(10,15,35,0.75);
+    border: 1px solid rgba(225,255,255,0.12);
+    border-radius: 25px;
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    box-shadow: 0 25px 60px rgba(0,0,0,0.5), rgba(37,99,235,0.12);
+    animation:cardAppear 0.8s ease;
+}
