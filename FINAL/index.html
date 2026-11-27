@@ -1,0 +1,288 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Amigo do Bolso</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">😊 Amigo do <span>Bolso</span></div>
+
+    <nav>
+        <a href="#inicio">Início</a>
+        <a href="#ofertas">Ofertas</a>
+        <a href="#categorias">Categorias</a>
+        <a href="#comparar">Comparar preços</a>
+    </nav>
+</header>
+
+<main>
+
+    <!-- BANNER PRINCIPAL -->
+    <section class="hero" id="inicio">
+        <div class="hero-content">
+            <h1>😊 Amigo do Bolso 😊</h1>
+            <p>Se você achar mais barato, a gente cobre!</p>
+            <a class="btn" href="#ofertas">VER OFERTAS</a>
+        </div>
+    </section>
+
+    <!-- FAIXA DE DESCONTOS -->
+    <div class="discount-strip">
+        <div class="discount">20%<span>OFF</span></div>
+        <div class="discount">30%<span>OFF</span></div>
+        <div class="discount">20%<span>OFF</span></div>
+        <div class="discount">10%<span>OFF</span></div>
+        <div class="discount">50%<span>OFF</span></div>
+        <div class="discount">30%<span>OFF</span></div>
+        <div class="discount">40%<span>OFF</span></div>
+    </div>
+
+    <!-- CATEGORIAS -->
+    <section id="categorias">
+
+        <h2 class="section-title">
+            Encontre o que você precisa!
+        </h2>
+
+        <p class="section-subtitle">
+            Economize em suas compras do dia a dia.
+        </p>
+
+        <div class="categories">
+
+            <div class="category">
+                <span class="emoji">🍎</span>
+                Hortifruti
+            </div>
+
+            <div class="category">
+                <span class="emoji">🥛</span>
+                Laticínios
+            </div>
+
+            <div class="category">
+                <span class="emoji">🥩</span>
+                Carnes
+            </div>
+
+            <div class="category">
+                <span class="emoji">🧹</span>
+                Limpeza
+            </div>
+
+        </div>
+    </section>
+
+    <!-- OFERTAS -->
+    <section class="products" id="ofertas">
+
+        <h2 class="section-title">
+            🔥 Ofertas imperdíveis
+        </h2>
+
+        <p class="section-subtitle">
+            Confira alguns produtos em destaque.
+        </p>
+
+        <input
+            class="search"
+            id="search"
+            placeholder="🔎 Pesquisar produto..."
+        >
+
+        <div class="product-grid" id="productGrid">
+
+            <article class="product-card" data-name="banana">
+
+                <div class="product-image">
+                    <span class="tag">20% OFF</span>
+                    🍌
+                </div>
+
+                <div class="product-info">
+                    <h3>Banana</h3>
+                    <div class="old-price">R$ 6,99/kg</div>
+                    <div class="price">R$ 5,59/kg</div>
+                    <div class="store">Mercado parceiro</div>
+                    <button onclick="offer('Banana')">Ver oferta</button>
+                </div>
+
+            </article>
+
+            <article class="product-card" data-name="maçã">
+
+                <div class="product-image">
+                    <span class="tag">30% OFF</span>
+                    🍎
+                </div>
+
+                <div class="product-info">
+                    <h3>Maçã</h3>
+                    <div class="old-price">R$ 9,99/kg</div>
+                    <div class="price">R$ 6,99/kg</div>
+                    <div class="store">Mercado parceiro</div>
+                    <button onclick="offer('Maçã')">Ver oferta</button>
+                </div>
+
+            </article>
+
+            <article class="product-card" data-name="leite">
+
+                <div class="product-image">
+                    <span class="tag">10% OFF</span>
+                    🥛
+                </div>
+
+                <div class="product-info">
+                    <h3>Leite integral</h3>
+                    <div class="old-price">R$ 5,99</div>
+                    <div class="price">R$ 5,39</div>
+                    <div class="store">Mercado parceiro</div>
+                    <button onclick="offer('Leite integral')">Ver oferta</button>
+                </div>
+
+            </article>
+
+            <article class="product-card" data-name="arroz">
+
+                <div class="product-image">
+                    <span class="tag">50% OFF</span>
+                    🍚
+                </div>
+
+                <div class="product-info">
+                    <h3>Arroz 5kg</h3>
+                    <div class="old-price">R$ 34,99</div>
+                    <div class="price">R$ 17,49</div>
+                    <div class="store">Mercado parceiro</div>
+                    <button onclick="offer('Arroz 5kg')">Ver oferta</button>
+                </div>
+
+            </article>
+
+        </div>
+    </section>
+
+    <!-- COMPARAÇÃO DE PREÇOS -->
+    <section class="compare" id="comparar">
+
+        <div class="compare-box">
+
+            <h2>💰 Encontrou mais barato?</h2>
+
+            <p>
+                Não fique pagando mais caro! Envie uma oferta
+                encontrada em outro estabelecimento para
+                nossa equipe analisar.
+            </p>
+
+            <button class="btn" onclick="openModal()">
+                ENVIAR OFERTA
+            </button>
+
+        </div>
+    </section>
+
+    <!-- COMO FUNCIONA -->
+    <section>
+
+        <h2 class="section-title">Como funciona?</h2>
+
+        <p class="section-subtitle">
+            Economizar ficou muito mais fácil.
+        </p>
+
+        <div class="steps">
+
+            <div class="step">
+                <div class="emoji">🛒</div>
+                <h3>1. Escolha</h3>
+                <p>Encontre os produtos que deseja comprar.</p>
+            </div>
+
+            <div class="step">
+                <div class="emoji">🔎</div>
+                <h3>2. Compare</h3>
+                <p>Confira os preços e encontre a melhor oferta.</p>
+            </div>
+
+            <div class="step">
+                <div class="emoji">💰</div>
+                <h3>3. Economize</h3>
+                <p>Compre melhor e cuide do seu bolso!</p>
+            </div>
+
+        </div>
+    </section>
+
+</main>
+
+<!-- RODAPÉ -->
+<footer>
+
+    <div class="logo">
+        😊 Amigo do <strong>Bolso</strong>
+    </div>
+
+    <p>Economia de verdade para você e sua família.</p>
+
+    <p>
+        © 2026 Amigo do Bolso - Todos os direitos reservados.
+    </p>
+
+</footer>
+
+<!-- MODAL DE OFERTAS -->
+<div class="modal" id="modal">
+
+    <div class="modal-box">
+
+        <button class="close" onclick="closeModal()">×</button>
+
+        <h2>📢 Envie uma oferta</h2>
+
+        <form id="offerForm">
+
+            <input
+                id="product"
+                placeholder="Nome do produto"
+                required
+            >
+
+            <input
+                placeholder="Preço encontrado (R$)"
+                type="number"
+                step="0.01"
+                required
+            >
+
+            <input
+                placeholder="Nome do mercado"
+                required
+            >
+
+            <textarea
+                placeholder="Link ou informações da oferta"
+            ></textarea>
+
+            <button class="btn" type="submit">
+                Enviar oferta
+            </button>
+
+        </form>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

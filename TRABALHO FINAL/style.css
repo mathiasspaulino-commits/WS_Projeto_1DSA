@@ -1,0 +1,50 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:Verdana, Geneva, Tahoma, sans-serif ;
+}
+
+html{
+    scrollbar-color: rgb(146, 163, 157);
+}
+
+body{
+    background-color: aquamarine;
+    color:black;
+}
+
+.header {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+
+    padding: 20px;
+
+    background-image: url("https://thumbs.dreamstime.com/z/funchal-madeira-portugal-de-setembro-pessoas-comprando-frutas-e-legumes-frescos-no-mercado-tradicional-dos-lavradores-em-capital-161286537.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.Imagem {
+    width: 550px;
+    height: 150px;
+    object-fit: contain;
+}
+
+.header img:first-child {
+    justify-self: start;
+}
+
+.header img:last-child {
+    justify-self: end;
+}
+
+.textos {
+    text-align: center;
+}
+
+.textos h1,
+.textos h2 {
+    margin: 50px;
+}
